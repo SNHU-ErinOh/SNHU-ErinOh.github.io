@@ -2,7 +2,9 @@
 
 [← Back to the ePortfolio home page](README.md)
 
-**Artifact:** Grazioso ... (CS 340, Client/Server Development) **Enhancement category:** Software ...
+**Artifact:** Grazioso Salvare Animal Rescue Dashboard (CS 340, Client/Server Development)
+
+**Enhancement category:** Software Design and Engineering (CS 499 Milestone Two)
 
 ## Code
 
