@@ -15,7 +15,7 @@
 
 My artifact is the Grazioso Salvare Animal Rescue Dashboard. I created it in CS 340, Client/Server Development, in the summer 2026 term (June to August 2026). Grazioso Salvare is a company that trains dogs for search and rescue. The dashboard reads 10,000 animal records from the Austin Animal Center in a MongoDB database. The user clicks a rescue type, such as Water Rescue, and the dashboard shows the matching dogs in a table, a breed chart, and a map. The original version had two files: a Python CRUD module and a Jupyter notebook. All the dashboard code was inside one notebook cell.
 
-![The enhanced dashboard running with all 10,000 records](images/e1-figure1.png)
+![The enhanced dashboard running with all 10,000 records](images/e1-figure1.jpg)
 
 *Figure 1. The enhanced dashboard running on my computer with all 10,000 records.*
 
@@ -28,24 +28,24 @@ I improved the artifact by changing the design of the whole application, not jus
 - **MVC structure:** I split the notebook into five files. `database.py` is the Model, `layout.py` is the View, and `callbacks.py` is the Controller. `config.py` loads the settings, and `app.py` connects the parts. Each file has one job, so the code is easier to read, test, and change.
 - **Security:** The password is now in a `.env` file, and `.gitignore` keeps it off GitHub. The password is also hidden when the settings are printed. `update()` and `delete()` now refuse an empty query, so one mistake cannot erase all 10,000 animals. The dashboard only runs on this computer (127.0.0.1). I also turned on MongoDB access control and created a new password, so the old CS 340 password no longer works.
 
-![MongoDB refuses a user who has not logged in](images/e1-figure2.png)
+![MongoDB refuses a user who has not logged in](images/e1-figure2.jpg)
 
 *Figure 2. With access control on, MongoDB refuses to show data to a user who has not logged in.*
 
 - **Error handling and logging:** Errors are written to a log file and raised as a `DatabaseError`. The app checks the database connection at startup with a 5-second timeout, and if the login fails, it stops with a clear message. The connection is always closed at the end.
 - **Testing:** I wrote 35 automated tests with pytest. The tests use mongomock, a fake database, so they never change real data. All 35 tests pass.
 
-![All 35 automated tests pass](images/e1-figure3.png)
+![All 35 automated tests pass](images/e1-figure3.jpg)
 
 *Figure 3. All 35 automated tests pass.*
 
 - **Bug fixes and cleanup:** The map now uses column names instead of column numbers 13, 14, 4, and 9, and the user can select any row. I also removed old FIXME comments and unused imports, fixed the misspelled word "occured" (now "occurred"), and added a header and docstrings to every file.
 
-![The Water Rescue filter shows 17 matching dogs](images/e1-figure4.png)
+![The Water Rescue filter shows 17 matching dogs](images/e1-figure4.jpg)
 
 *Figure 4. The Water Rescue filter shows 17 matching dogs on two pages.*
 
-![Selecting a different row moves the map marker](images/e1-figure5.png)
+![Selecting a different row moves the map marker](images/e1-figure5.jpg)
 
 *Figure 5. Selecting a different row moves the map marker. In CS 340, the map could only show the first row.*
 
