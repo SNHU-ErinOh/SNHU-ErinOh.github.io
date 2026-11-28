@@ -9,7 +9,7 @@ I work in data transformation, and I want to work in data architecture in the fu
 
 ## My Work
 
-- **Code Review:** coming soon
+- **[Code Review (video)](https://youtu.be/0_L03AhFVr0)**: a review of the original CS 340 code in three categories, with my enhancement plan
 - **[Enhancement One: Software Design and Engineering](enhancement-one.md)**
 - **Enhancement Two: Algorithms and Data Structures:** coming soon
 - **Enhancement Three: Databases:** coming soon
