@@ -96,7 +96,7 @@ Yes, I met the outcomes that I planned in Module One for this enhancement.
 - I added the three-step read, the unique index on `rec_num`, and the filter that leaves out unavailable dogs. The last two ideas came from problems that I found in Enhancement Two.
 - I added the sort and the hint after I found that an index changed the order of tied dogs.
 - I planned the built-in `read` role, but I used a custom role, because it allows only `find` on only the `animals` collection.
-- I kept the old `aacuser` account for now, so I can still run my Milestone Three version for comparison. The dashboard no longer uses it, and I will remove it before I finalize my ePortfolio.
+- I kept the old aacuser account for a short time, so I could compare my Milestone Three version. The dashboard no longer used it, so I removed it before I finalized my ePortfolio.
 
 My outcome-coverage plan has no other changes. With this enhancement, all five course outcomes have evidence in my ePortfolio. What remains is to apply my instructor's feedback to all three enhancements and to write my professional self-assessment.
 
