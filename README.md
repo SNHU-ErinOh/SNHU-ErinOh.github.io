@@ -2,7 +2,7 @@
 
 Welcome to my ePortfolio! This is my capstone project for CS 499 at Southern New Hampshire University (SNHU).
 
-**Quick links:** [Code Review (video)](https://youtu.be/0_L03AhFVr0) · [Enhancement One](enhancement-one.html) · [Enhancement Two](enhancement-two.html) · [Enhancement Three](enhancement-three.html) · [Project code](https://github.com/SNHU-ErinOh/CS-499-Capstone-Grazioso-Dashboard)
+**Quick links:** [Code Review (video)](https://youtu.be/0_L03AhFVr0) · [Enhancement One](https://snhu-erinoh.github.io/enhancement-one.html) · [Enhancement Two](https://snhu-erinoh.github.io/enhancement-two.html) · [Enhancement Three](https://snhu-erinoh.github.io/enhancement-three.html) · [Project code](https://github.com/SNHU-ErinOh/CS-499-Capstone-Grazioso-Dashboard)
 
 ---
 
