@@ -78,7 +78,7 @@ I am ready for the next step in my career. I want to use these skills to build d
 |---|---|
 | [Code Review (video)](https://youtu.be/0_L03AhFVr0) | A review of the original CS 340 code in three categories, with my enhancement plan |
 | [Original CS 340 code](https://github.com/SNHU-ErinOh/CS-499-Capstone-Grazioso-Dashboard/tree/enhancement-one/original) | The code before any enhancements |
-| [Enhancement One: Software Design and Engineering](enhancement-one.html) | Narrative, figures, and code after Enhancement One |
-| [Enhancement Two: Algorithms and Data Structures](enhancement-two.html) | Narrative, figures, benchmark, and code after Enhancement Two |
-| [Enhancement Three: Databases](enhancement-three.html) | Narrative, figures, explain() results, and code after Enhancement Three |
+| [Enhancement One: Software Design and Engineering](https://snhu-erinoh.github.io/enhancement-one.html) | Narrative, figures, and code after Enhancement One |
+| [Enhancement Two: Algorithms and Data Structures](https://snhu-erinoh.github.io/enhancement-two.html) | Narrative, figures, benchmark, and code after Enhancement Two |
+| [Enhancement Three: Databases](https://snhu-erinoh.github.io/enhancement-three.html) | Narrative, figures, explain() results, and code after Enhancement Three |
 | [Project code (final version)](https://github.com/SNHU-ErinOh/CS-499-Capstone-Grazioso-Dashboard) | The complete, final project on GitHub |
