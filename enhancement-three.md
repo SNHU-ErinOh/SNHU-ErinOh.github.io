@@ -98,7 +98,7 @@ Yes, I met the outcomes that I planned in Module One for this enhancement.
 - I planned the built-in `read` role, but I used a custom role, because it allows only `find` on only the `animals` collection.
 - I kept the old aacuser account for a short time, so I could compare my Milestone Three version. The dashboard no longer used it, so I removed it before I finalized my ePortfolio.
 
-My outcome-coverage plan has no other changes. With this enhancement, all five course outcomes have evidence in my ePortfolio. What remains is to apply my instructor's feedback to all three enhancements and to write my professional self-assessment.
+My outcome-coverage plan has no other changes. With this enhancement, all five course outcomes have evidence in my ePortfolio.
 
 ## 4. Reflection
 
